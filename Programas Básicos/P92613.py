@@ -1,4 +1,4 @@
 numero = input()
 import math
 if float(numero) >= 0:
-    salida = math.floor(float(numero)), math.ceil(float(numero))
+    print(math.floor(float(numero)), math.ceil(float(numero)), round(float(numero) + 0.01))
